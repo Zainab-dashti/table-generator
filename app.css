@@ -1,0 +1,60 @@
+/* Body Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e1898c, #ce8672, #fbc2eb);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Heading */
+h1 {
+    margin-top: 50px;
+    color: #ffffff;
+    font-size: 40px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+/* Container Box */
+.container {
+    margin-top: 30px;
+    background: rgba(255, 255, 255, 0.25);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+    text-align: center;
+}
+
+/* Inputs */
+input {
+    width: 250px;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #492f1c, #ee0979);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(45deg, #ee0979, #ff6a00);
+}
